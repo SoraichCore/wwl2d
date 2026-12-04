@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "models": {
+    "camellya": {
+      "names": ["Camellya"],
+      "base": "Portraits_Chun",
+      "files": {
+        "skeleton": "models/camellya/Portraits_Chun_ske.json",
+        "atlas": "models/camellya/Portraits_Chun_tex.json",
+        "texture": "models/camellya/Portraits_Chun_tex.webp"
+      },
+      "fit": { "mode": "manual", "scale": 0.13, "y": 0.39 }
+    },
+    "feibi": {
+      "names": ["Phoebe", "Feibi"],
+      "base": "Portraits_Feibi",
+      "files": {
+        "skeleton": "models/feibi/Portraits_Feibi_ske.json",
+        "atlas": "models/feibi/Portraits_Feibi_tex.json",
+        "texture": "models/feibi/Portraits_Feibi_tex.webp"
+      },
+      "fit": { "mode": "auto", "margin": 0.14 }
+    }
+  }
+}
